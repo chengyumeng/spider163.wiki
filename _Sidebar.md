@@ -1,2 +1,2 @@
 - 测试
-    - [简介](introduction.md)
+    - [简介](introduction)
